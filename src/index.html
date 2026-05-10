@@ -1,0 +1,299 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .hero-bg {
+      background: linear-gradient(135deg, #fef3c7 0%, #fed7aa 100%);
+    }
+    .photo-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .photo-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top White Bar -->
+  <div class="bg-green-400 border-b border-gray-200">
+    <div class="container mx-auto flex justify-between items-center py-2 px-4">
+      <!-- Left side text -->
+      <div class="text-sm text-gray-700 flex flex-wrap gap-3">
+        <span>EIIN: <strong>109039</strong></span>
+        <span>|</span>
+        <span>College Code: <strong>2144</strong></span>
+        <span>|</span>
+        <span>School Code: <strong>2379</strong></span>
+        <span>|</span>
+        <span>📞 88-02-999033170, 903-3170</span>
+      </div>
+      <!-- Right side buttons -->
+      <div class="flex gap-2">
+        <a href="#" class="bg-yellow-400 text-black px-3 py-1 text-sm font-semibold rounded hover:bg-yellow-500">
+          Job Application
+        </a>
+        <a href="#" class="bg-green-600 text-white px-3 py-1 text-sm font-semibold rounded hover:bg-green-700">
+          Login
+        </a>
+        <a href="#" class="bg-red-600 text-white px-3 py-1 text-sm font-semibold rounded hover:bg-red-700">
+          Online Admission
+        </a>
+      </div>
+    </div>
+  </div>  
+
+  <!-- Header Section-->
+  <header class="bg-white shadow-sm">
+    <div class="container mx-auto">
+      <div class="flex justify-between items-center py-4 px-4">
+        <!--Logo-->
+        <div class="flex items-center gap-3">
+          <img src="./download.jpg" alt="Logo" class="w-12 h-12 object-cover rounded-full border-2 border-green-500" />
+          <h2 class="text-green-600 text-2xl md:text-3xl font-bold">Rajendrapur Cantonment Public College</h2>
+        </div>
+
+        <!--Menu-->
+        <nav class="hidden md:block">
+          <ul class="flex gap-6 items-center h-full">
+            <li><a href="#" class="px-3 py-2 font-semibold text-blue-700 hover:text-green-500 transition duration-300">About Us</a></li>
+            <li><a href="#" class="px-3 py-2 font-semibold text-blue-700 hover:text-green-500">Administration</a></li>
+            <li><a href="#" class="px-3 py-2 font-semibold text-blue-700 hover:text-green-500">Academics</a></li>
+            <li><a href="#" class="px-3 py-2 font-semibold text-blue-700 hover:text-green-500">Co-Curricular</a></li>
+            <li><a href="#" class="px-3 py-2 font-semibold text-blue-700 hover:text-green-500">Admission</a></li>
+            <li><a href="#" class="px-3 py-2 font-semibold text-blue-700 hover:text-green-500">Facilities</a></li>
+          </ul>
+        </nav>
+        
+        <!-- Mobile Menu Button -->
+        <button class="md:hidden text-green-600 text-2xl">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!--Hero Section-->
+  <section class="hero-bg py-16 md:py-24">
+    <div class="container mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center px-4">
+        <!-- Text Content -->
+        <div class="text-center lg:text-left">
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-6 leading-tight">Welcome To RCPSC</h1>
+          <p class="text-green-600 font-bold text-xl md:text-2xl mb-6">Spring 2026 applications are now open</p>
+          <p class="text-gray-700 text-lg md:text-xl mb-8 leading-relaxed">Rajendrapur Cantonment Public School & College (RCPSC) is one of the leading institutions in Bangladesh in imparting quality education to all of its students.</p>
+          
+          <!-- Call-to-Action Buttons -->
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+            <a href="#" class="bg-green-600 text-white px-8 py-3 rounded-lg font-semibold text-lg hover:bg-green-700 transition duration-300 shadow-md">
+              Apply Now
+            </a>
+            <a href="#" class="bg-white text-green-600 border-2 border-green-600 px-8 py-3 rounded-lg font-semibold text-lg hover:bg-green-50 transition duration-300">
+              Learn More
+            </a>
+          </div>
+        </div>
+        
+        <!-- Image Content -->
+        <div class="flex justify-center lg:justify-end">
+          <img src="./17373676664r.jpg" alt="RCPSC Campus" 
+               class="w-full max-w-lg rounded-2xl shadow-2xl object-cover h-80 md:h-96 lg:h-[500px]">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Additional Info Section -->
+  <section class="bg-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="text-center p-6 bg-amber-50 rounded-lg shadow-sm">
+          <h3 class="text-xl font-bold text-green-700 mb-3">Quality Education</h3>
+          <p class="text-gray-600">We provide world-class education with modern teaching methods and curriculum.</p>
+        </div>
+        <div class="text-center p-6 bg-amber-50 rounded-lg shadow-sm">
+          <h3 class="text-xl font-bold text-green-700 mb-3">Experienced Faculty</h3>
+          <p class="text-gray-600">Our teachers are highly qualified and dedicated to student success.</p>
+        </div>
+        <div class="text-center p-6 bg-amber-50 rounded-lg shadow-sm">
+          <h3 class="text-xl font-bold text-green-700 mb-3">Modern Facilities</h3>
+          <p class="text-gray-600">State-of-the-art facilities to support academic and extracurricular activities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Cards Section -->
+  <section class="bg-gray-50 py-16">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-green-700 mb-4">Campus Life at RCPSC</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Explore our vibrant campus life through these glimpses of daily activities and events.</p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Photo Card 1 -->
+        <div class="photo-card bg-white rounded-xl overflow-hidden shadow-md">
+          <div class="h-48 bg-gray-200 flex items-center justify-center overflow-hidden">
+            <img src="./class.jpg" alt="Modern Classrooms" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Modern Classrooms</h3>
+            <p class="text-gray-600 mb-4">Our classrooms are equipped with modern technology to enhance learning experiences.</p>
+            <a href="#" class="text-green-600 font-semibold hover:text-green-700 flex items-center">
+              View Gallery
+              <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Photo Card 2 -->
+        <div class="photo-card bg-white rounded-xl overflow-hidden shadow-md">
+          <div class="h-48 bg-gray-200 flex items-center justify-center overflow-hidden">
+            <img src="./sp.jpg" alt="Sports Facilities" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Sports Facilities</h3>
+            <p class="text-gray-600 mb-4">State-of-the-art sports facilities for physical development and team building.</p>
+            <a href="#" class="text-green-600 font-semibold hover:text-green-700 flex items-center">
+              View Gallery
+              <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Photo Card 3 -->
+        <div class="photo-card bg-white rounded-xl overflow-hidden shadow-md">
+          <div class="h-48 bg-gray-200 flex items-center justify-center overflow-hidden">
+            <img src="./lab.jpg" alt="Science Labs" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Science Labs</h3>
+            <p class="text-gray-600 mb-4">Well-equipped laboratories for practical learning and scientific exploration.</p>
+            <a href="#" class="text-green-600 font-semibold hover:text-green-700 flex items-center">
+              View Gallery
+              <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Photo Card 4 (Updated with image) -->
+        <div class="photo-card bg-white rounded-xl overflow-hidden shadow-md">
+          <div class="h-48 bg-gray-200 flex items-center justify-center overflow-hidden">
+            <img src="./library.jpg" alt="Library" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Library</h3>
+            <p class="text-gray-600 mb-4">Extensive collection of books and digital resources for comprehensive learning.</p>
+            <a href="#" class="text-green-600 font-semibold hover:text-green-700 flex items-center">
+              View Gallery
+              <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Photo Card 5 (Updated with image) -->
+        <div class="photo-card bg-white rounded-xl overflow-hidden shadow-md">
+          <div class="h-48 bg-gray-200 flex items-center justify-center overflow-hidden">
+            <img src="./cultural.jpg" alt="Cultural Events" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Cultural Events</h3>
+            <p class="text-gray-600 mb-4">Vibrant cultural activities that celebrate diversity and creativity.</p>
+            <a href="#" class="text-green-600 font-semibold hover:text-green-700 flex items-center">
+              View Gallery
+              <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Photo Card 6 (Updated with image) -->
+        <div class="photo-card bg-white rounded-xl overflow-hidden shadow-md">
+          <div class="h-48 bg-gray-200 flex items-center justify-center overflow-hidden">
+            <img src="./computer-lab.jpg" alt="Computer Lab" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Computer Lab</h3>
+            <p class="text-gray-600 mb-4">Modern computer labs with high-speed internet and latest software.</p>
+            <a href="#" class="text-green-600 font-semibold hover:text-green-700 flex items-center">
+              View Gallery
+              <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center mt-12">
+        <a href="#" class="inline-block bg-green-600 text-white px-8 py-3 rounded-lg font-semibold text-lg hover:bg-green-700 transition duration-300">
+          View All Photos
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section (New Addition) -->
+  <footer class="bg-gray-800 text-white pt-16 pb-8 border-t-4 border-green-500">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
+        <!-- About -->
+        <div>
+          <h4 class="text-2xl font-bold mb-6 text-green-400">RCPSC</h4>
+          <p class="text-gray-400 leading-relaxed mb-4">
+            Rajendrapur Cantonment Public School & College is a prestigious educational institution dedicated to academic excellence, discipline, and character building.
+          </p>
+        </div>
+        
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-xl font-bold mb-6 border-b-2 border-green-500 inline-block pb-1">Quick Links</h4>
+          <ul class="text-gray-400 space-y-3">
+            <li><a href="#" class="hover:text-green-400 transition duration-300">➔ Notice Board</a></li>
+            <li><a href="#" class="hover:text-green-400 transition duration-300">➔ Academic Calendar</a></li>
+            <li><a href="#" class="hover:text-green-400 transition duration-300">➔ Result Portal</a></li>
+            <li><a href="#" class="hover:text-green-400 transition duration-300">➔ Contact & Location</a></li>
+          </ul>
+        </div>
+        
+        <!-- Contact Info -->
+        <div>
+          <h4 class="text-xl font-bold mb-6 border-b-2 border-green-500 inline-block pb-1">Contact Us</h4>
+          <ul class="text-gray-400 space-y-3">
+            <li class="flex items-start">
+              <span class="mr-3">📍</span> 
+              <span>Rajendrapur Cantonment,<br> Gazipur, Bangladesh</span>
+            </li>
+            <li class="flex items-center">
+              <span class="mr-3">📞</span> 
+              <span>+88-02-999033170, 903-3170</span>
+            </li>
+            <li class="flex items-center">
+              <span class="mr-3">✉️</span> 
+              <span>info@rcpsc.edu.bd</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Copyright -->
+      <div class="border-t border-gray-700 pt-8 text-center text-gray-400 text-sm">
+        <p>&copy; 2026 Rajendrapur Cantonment Public School & College. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
